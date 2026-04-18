@@ -1,0 +1,16 @@
+{
+  "name": "hermes-test",
+  "version": "1.0.0",
+  "description": "Test repository for Hermes Agent GitHub integration",
+  "author": "qlf025",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/qlf025/hermes-test-001"
+  },
+  "keywords": ["hermes", "agent", "test"],
+  "config": {
+    "environment": "test",
+    "debug": true
+  }
+}
